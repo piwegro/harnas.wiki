@@ -1,9 +1,7 @@
-# API endpoints
-
 All non-ASCII characters are escaped, i.e. `ą` is replaced with `\u0105`.
 All of the responses are **not** pretty-printed in the production environment.
 
-## Types
+# Types
 
 At first we declare some primitive types:
 
